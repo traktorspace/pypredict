@@ -18,12 +18,12 @@ fi
 function get-variants() {
     local version="$1"
 
-    if [[ "${version}" = '38' || "${version}" = '39' || "${version}" = '310' || "${version}" = '311' ]] ; then
-        echo /
-    elif [[ "${version}" = '27' ]] ; then
+    if [[ "${version}" = '27' ]] ; then
         echo m mu
+    elif [[ "${version}" = '314' ]] || [[ "${version}" = '315' ]] ; then
+        echo / t
     else
-        echo m
+        echo /
     fi
 }
 
